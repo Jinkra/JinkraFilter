@@ -1,0 +1,13 @@
+name: JinkraFilter
+version: 1.1.0
+main: cn.jinkra.filter.JinkraFilter
+api-version: '1.20'
+author: Jinkra
+description: 脏话打码并公屏提示，短时多次踢出；敏感词不许发送
+commands:
+  jfilter:
+    description: 重新加载屏蔽词；/jfilter test 一句话 看会变成什么样
+    permission: jinkrafilter.admin
+permissions:
+  jinkrafilter.admin:
+    default: op
